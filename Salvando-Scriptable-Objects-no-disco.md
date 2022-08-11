@@ -103,8 +103,8 @@ Como resultado deste processo, temos.:
 - `User`: Gere regras de negocio do usuário;
 - `UserData`: Camada de dados do usuário;
 
-Este padrão de design é comumente utilizado em aplicações que utilizam `MVC` ou `DDD`, por facilitar o transporte da camdada de dados.V
-amos utilizar o `LocalStorage` para armazenar `UserData` no disco.:
+Este padrão de design é comumente utilizado em aplicações que utilizam `MVC` ou `DDD`, por facilitar o transporte da camada de dados.
+Vamos utilizar o `LocalStorage` para armazenar `UserData` no disco.:
 
 ```cs
 using System;
@@ -158,6 +158,6 @@ public class User : ScriptableObject
 
 Note que os metodos `Save` e `Load` lidam diretamente com acamada de dados.
 
-Você pode encontrar  exemplo completo está disponivel no menu do Uity Package Manager:
+Você pode encontrar exemplo completo no menu do Uity Package Manager:
 
 ![image](https://user-images.githubusercontent.com/6765023/184224146-a153b27e-fc20-419d-9dc3-8975de411086.png)
